@@ -41,11 +41,21 @@ Burada kulübümüzün ekipleri ve üyeleri tarafından geliştirilen projeleri,
 
 ## Öne Çıkan Projeler
 
-**Kulüp Altyapısı**
-- [`skylab-site`](https://github.com/skylab-kulubu/skylab-site): Kulübün web sitesi
-- [`dotnet-skylab`](https://github.com/skylab-kulubu/dotnet-skylab): Kulüp servislerini besleyen modüler .NET backend
-- [`e-skylab`](https://github.com/skylab-kulubu/e-skylab): SKY LAB için SSO çözümü
-- [`forms-frontend`](https://github.com/skylab-kulubu/forms-frontend): Form oluşturma ve yönetim platformu
+**Kulüp Platformu**
+
+Kulübün üyelik, kimlik, etkinlik, form, bildirim ve içerik ürünleri tek kimlik (e-skylab) ve tek kayıt sistemi (core) üzerinde çalışır. Mimari, kararlar, depo kataloğu ve yerel kurulum: [`e-skylab`](https://github.com/skylab-kulubu/e-skylab).
+
+| Ürün | Ne yapar | Depo |
+|------|----------|------|
+| e-skylab (giriş) | Tek kimlik: giriş, kayıt, oturum, gruplar | [`e-skylab-keycloak`](https://github.com/skylab-kulubu/e-skylab-keycloak) |
+| Hesap merkezi | Kişinin kendi hesabı, güvenlik ve oturumları | [`account-center`](https://github.com/skylab-kulubu/account-center) |
+| core | Üyeler, ekipler, etkinlik, bilet, yoklama, sertifika | [`core-backend`](https://github.com/skylab-kulubu/core-backend) |
+| Yönetim paneli | Ekip, etkinlik ve kulüp yönetimi | [`core-frontend`](https://github.com/skylab-kulubu/core-frontend) |
+| SkyNotify | Bildirim ve posta | [`skynotify-backend`](https://github.com/skylab-kulubu/skynotify-backend), [`skynotify-frontend`](https://github.com/skylab-kulubu/skynotify-frontend) |
+| SkyMail | Kulüp adresleri ve ortak posta kutusu | [`skymail-backend`](https://github.com/skylab-kulubu/skymail-backend), [`skymail-frontend`](https://github.com/skylab-kulubu/skymail-frontend) |
+| Forms | Form oluşturma, doldurma ve yanıtlar | [`forms-backend`](https://github.com/skylab-kulubu/forms-backend), [`forms-frontend`](https://github.com/skylab-kulubu/forms-frontend) |
+| Kulüp sitesi | [yildizskylab.com](https://yildizskylab.com) | [`skylab-site`](https://github.com/skylab-kulubu/skylab-site) |
+| sky-app | Mobil uygulama | [`sky-app`](https://github.com/skylab-kulubu/sky-app) |
 
 **Etkinlik Arşivleri**
 - [`SKYDAYS-CTF-26`](https://github.com/skylab-kulubu/SKYDAYS-CTF-26), [`SKYDAYS-CTF-25`](https://github.com/skylab-kulubu/SKYDAYS-CTF-25): Siber güvenlik zirvemizin CTF soruları ve çözümleri
@@ -76,6 +86,8 @@ Burada kulübümüzün ekipleri ve üyeleri tarafından geliştirilen projeleri,
 ## Katkıda Bulunmak
 
 Kulüp üyesiysen ekibinin reposuna katkıda bulunabilirsin. Dışarıdan katkılara açık projelerimizde issue açabilir veya pull request gönderebilirsin.
+
+Güvenlik açığı bulduysan herkese açık issue açma; [güvenlik politikasındaki](https://github.com/skylab-kulubu/.github/blob/main/SECURITY.md) yoldan bildir.
 
 ## İletişim
 
